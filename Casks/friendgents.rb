@@ -1,8 +1,8 @@
 cask "friendgents" do
-  version "0.1.0"
-  sha256 "51b02bb590df5fd2517ebbb5626991832e67e82ebc75c74a9a0592dbd77f5ad0"
+  version "0.1.1"
+  sha256 "04608e708628864001bfcca1bf9c4c335eaa7abede737eb5273da53655e7ffe7"
 
-  url "https://friendgents-releases.goblins.sh/homebrew/Friendgents-0.1.0-macos-arm64.dmg",
+  url "https://friendgents-releases.goblins.sh/homebrew/Friendgents-0.1.1-macos-arm64.dmg",
       verified: "friendgents-releases.goblins.sh/"
   name "Friendgents"
   desc "Share live coding-agent activity securely with friends"
