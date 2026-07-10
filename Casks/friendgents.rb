@@ -31,9 +31,9 @@ cask "friendgents" do
   ]
 
   caveats <<~EOS
-    Friendgents is currently distributed without Apple notarization. Install it
-    with Homebrew's quarantine bypass only if you trust this tap:
+    Friendgents is currently distributed without Apple notarization. After
+    installing, remove Apple's download quarantine only if you trust this tap:
 
-      HOMEBREW_CASK_OPTS=--no-quarantine brew install --cask Daniyaalbeg/tap/friendgents
+      xattr -dr com.apple.quarantine /Applications/Friendgents.app
   EOS
 end
